@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-22",
+  "slug": "https://www.taipeitimes.com/News/lang/archives/2026/12/22/2003869866",
+  "source": "Taipei Times 中英對照",
+  "title": "Peak darkness arrives with the Winter Solstice on Tuesday, but it only gets brighter from then on",
+  "titleZh": "冬至迎來全年最長黑夜 白晝自此漸增長",
+  "level": 0,
+  "link": "https://www.taipeitimes.com/News/lang/archives/2026/12/22/2003869866",
+  "published": "2026-12-22",
+  "teaser": "Today is the shortest day of the year north of the equator, where the winter solstice marks the start of astronomical winter. It’s the opposite in the Southern Hemisphere, where it is the longest day of the year and summer will start.",
+  "words": [
+   [
+    146,
+    "annual",
+    0
+   ],
+   [
+    5,
+    "amounts",
+    0
+   ],
+   [
+    183,
+    "creating",
+    0
+   ],
+   [
+    227,
+    "rises",
+    0
+   ],
+   [
+    151,
+    "due",
+    0
+   ],
+   [
+    783,
+    "minutes",
+    0
+   ],
+   [
+    584,
+    "directly",
+    1
+   ]
+  ],
+  "stats": {
+   "words": 512,
+   "avgSentence": 15.5
+  }
+ },
+ {
   "date": "2026-12-21",
   "slug": "diana’s black dress sells for millions of dollars",
   "source": "News in Levels",

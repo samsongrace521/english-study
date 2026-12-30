@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-30",
+  "slug": "https://www.taipeitimes.com/News/lang/archives/2026/12/30/2003870294",
+  "source": "Taipei Times 中英對照",
+  "title": "ENGLISH DIGEST",
+  "titleZh": "實用美語(空中美語)",
+  "level": 0,
+  "link": "https://www.taipeitimes.com/News/lang/archives/2026/12/30/2003870294",
+  "published": "2026-12-30",
+  "teaser": "Did a tiny snowball just fly past a tree branch? On the snowy island of Hokkaido, Japan, people often believe they have witnessed such a sight.",
+  "words": [
+   [
+    24,
+    "fly",
+    1
+   ],
+   [
+    582,
+    "branch",
+    0
+   ],
+   [
+    477,
+    "appeal",
+    0
+   ],
+   [
+    225,
+    "identify",
+    0
+   ],
+   [
+    665,
+    "retain",
+    0
+   ],
+   [
+    570,
+    "consequently",
+    1
+   ],
+   [
+    405,
+    "addition",
+    1
+   ],
+   [
+    698,
+    "found",
+    0
+   ],
+   [
+    164,
+    "local",
+    0
+   ]
+  ],
+  "stats": {
+   "words": 223,
+   "avgSentence": 13.1
+  }
+ },
+ {
   "date": "2026-12-29",
   "slug": "https://www.taipeitimes.com/News/lang/archives/2026/12/29/2003870233",
   "source": "Taipei Times 中英對照",
